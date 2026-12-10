@@ -3,6 +3,7 @@
 
   <rule id="100100" level="0">
     <decoded_as>fail2ban</decoded_as>
+    <location>fail2ban.log</location>
     <description>Fail2Ban event.</description>
   </rule>
 
