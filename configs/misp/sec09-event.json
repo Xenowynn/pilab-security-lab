@@ -1,0 +1,14 @@
+{
+  "Event": {
+    "info": "PilabSOC lab - SSH brute-force test indicators (Sec 09)",
+    "distribution": "0",
+    "threat_level_id": "2",
+    "analysis": "2",
+    "Tag": [{"name": "tlp:clear"}],
+    "Attribute": [
+      {"type": "ip-src", "category": "Network activity", "value": "203.0.113.50", "to_ids": true, "comment": "Simulated SSH brute-force source - fail2ban ban test IP for Sec 11 closed loop"},
+      {"type": "ip-src", "category": "Network activity", "value": "198.51.100.23", "to_ids": true, "comment": "Secondary simulated brute-force source"},
+      {"type": "domain", "category": "Network activity", "value": "ssh-brute.example.net", "to_ids": true, "comment": "Simulated attacker infrastructure domain (RFC 2606 reserved)"}
+    ]
+  }
+}
